@@ -87,6 +87,6 @@ _1x Pre-Heated Oven, 1x Nutriment of The Infinite, 5x Eternal Fragment, 2x Infin
 
 **How to Craft**
 
-
+![image](https://user-images.githubusercontent.com/78982544/172707250-fd776e98-a52a-41d4-9ba6-f5a8e32f2349.png)
 _1x Voltaic Core, 1x Fusion Chamber, 3x Infinium_
 
